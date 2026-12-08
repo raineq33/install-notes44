@@ -1,0 +1,6 @@
+[user]
+	name = Raine Qureshi
+	email = raineq33@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
